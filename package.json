@@ -1,0 +1,9 @@
+{
+  "name": "rtirl-repro",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@rtirl/api": "^1.2.1"
+  }
+}
